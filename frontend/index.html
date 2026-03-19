@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <meta charset="UTF-8">
+    <title>PrestaSync Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📦 PrestaSync Dashboard</h1>
+
+    <p id="ultima-actualizacion"></p>
+
+    <div class="card">
+        <button onclick="ejecutarSync()">🔄 Sincronizar</button>
+        <button onclick="verEstado()">📡 Ver estado</button>
+        <p id="estado"></p>
+    </div>
+
+    <div class="card">
+        <h2>💰 Valor inventario</h2>
+        <button onclick="cargarValor()">Calcular</button>
+        <p id="valor"></p>
+    </div>
+
+    <div class="card">
+        <h2>📦 Productos</h2>
+        <button onclick="cargarProductos()">Cargar</button>
+        <ul id="productos"></ul>
+    </div>
+
+    <div class="card">
+        <h2>📊 Estado de Productos</h2>
+        <button onclick="cargarGrafica()">Generar gráfica</button>
+        <canvas id="graficaProductos"></canvas>
+    </div>
+
+    <div class="card">
+        <h2>📜 Logs</h2>
+        <button onclick="cargarLogs()">Ver logs</button>
+        <ul id="logs"></ul>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
